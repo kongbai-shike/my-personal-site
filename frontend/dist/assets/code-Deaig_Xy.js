@@ -1,0 +1,1 @@
+import{r as t}from"./request-B1jvHqID.js";function c(e=""){return t.get("/api/code-projects",{params:e?{language:e}:void 0})}function d(e){return t.post("/api/code-projects",e)}function p(e,o){return t.put(`/api/code-projects/${e}`,o)}function n(e){return t.delete(`/api/code-projects/${e}`)}export{d as c,n as d,c as g,p as u};

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>个人数字花园 - 代码</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body class="page">
+<header class="top-nav">
+  <div class="nav-inner">
+    <div class="logo">数字花园</div>
+    <nav class="nav-links">
+      <a href="/index.html">首页</a>
+      <a href="/code.html" class="active">代码</a>
+      <a href="/games.html">游戏</a>
+      <a href="/videos.html">视频</a>
+      <a href="/novels.html">小说</a>
+      <a href="/admin.html" id="admin-link" class="admin-only" style="display:none;">后台</a>
+    </nav>
+  </div>
+  <div class="nav-shadow"></div>
+</header>
+
+<main class="content">
+  <section class="toolbar">
+    <div class="toolbar-left">
+      <button class="chip active" data-lang="">全部</button>
+      <button class="chip" data-lang="Java">Java</button>
+      <button class="chip" data-lang="Python">Python</button>
+      <button class="chip" data-lang="JavaScript">JavaScript</button>
+      <button class="chip" data-lang="TypeScript">TypeScript</button>
+    </div>
+  </section>
+
+  <section id="code-list" class="card-list"></section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> 个人数字花园</span>
+</footer>
+
+<script src="/js/common.js"></script>
+<script src="/js/code.js"></script>
+</body>
+</html>
+

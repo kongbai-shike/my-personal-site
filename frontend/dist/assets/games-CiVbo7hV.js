@@ -1,0 +1,1 @@
+import{r as a}from"./request-B1jvHqID.js";function n(){return a.get("/api/games")}function s(e){return a.post("/api/games",e)}function u(e,t){return a.put(`/api/games/${e}`,t)}function m(e){return a.delete(`/api/games/${e}`)}export{s as c,m as d,n as g,u};

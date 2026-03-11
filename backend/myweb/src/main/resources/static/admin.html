@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>后台管理 - 个人数字花园</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body class="page admin-page">
+<header class="top-nav">
+  <div class="nav-inner">
+    <div class="logo">数字花园后台</div>
+    <nav class="nav-links">
+      <a href="/index.html">返回前台</a>
+    </nav>
+  </div>
+  <div class="nav-shadow"></div>
+</header>
+
+<main class="admin-layout">
+  <aside class="admin-sidebar">
+    <div class="admin-user" id="admin-user">未登录</div>
+    <button class="sidebar-item" data-tab="projects">代码项目</button>
+    <button class="sidebar-item" data-tab="games">游戏</button>
+    <button class="sidebar-item" data-tab="videos">视频</button>
+    <button class="sidebar-item" data-tab="novels">小说</button>
+    <button class="sidebar-item danger" id="btn-logout">退出登录</button>
+  </aside>
+
+  <section class="admin-main">
+    <div id="login-panel" class="card">
+      <h2>管理员登录</h2>
+      <label class="field">
+        <span>用户名</span>
+        <input type="text" id="login-username">
+      </label>
+      <label class="field">
+        <span>密码</span>
+        <input type="password" id="login-password">
+      </label>
+      <button id="btn-login" class="primary-btn full">登录</button>
+      <p class="hint">首次使用可先调用 <code>/api/auth/register</code> 接口创建管理员账户。</p>
+    </div>
+
+    <div id="admin-panels" style="display:none;">
+      <div class="admin-toolbar">
+        <button id="btn-add" class="primary-btn">新增</button>
+      </div>
+      <div id="table-container" class="card"></div>
+    </div>
+  </section>
+</main>
+
+<script src="/js/common.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>
+

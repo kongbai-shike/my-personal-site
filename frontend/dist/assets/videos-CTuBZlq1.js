@@ -1,0 +1,1 @@
+import{r as i}from"./request-B1jvHqID.js";function r(){return i.get("/api/videos")}function n(e){return i.post("/api/videos/fetch-from-bilibili",e)}function s(e){return i.post("/api/videos",e)}function u(e,t){return i.put(`/api/videos/${e}`,t)}function a(e){return i.delete(`/api/videos/${e}`)}export{s as c,a as d,n as f,r as g,u};

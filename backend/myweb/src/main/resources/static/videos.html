@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>个人数字花园 - 视频</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body class="page">
+<header class="top-nav">
+  <div class="nav-inner">
+    <div class="logo">数字花园</div>
+    <nav class="nav-links">
+      <a href="/index.html">首页</a>
+      <a href="/code.html">代码</a>
+      <a href="/games.html">游戏</a>
+      <a href="/videos.html" class="active">视频</a>
+      <a href="/novels.html">小说</a>
+      <a href="/admin.html" id="admin-link" class="admin-only" style="display:none;">后台</a>
+    </nav>
+  </div>
+  <div class="nav-shadow"></div>
+</header>
+
+<main class="content">
+  <section class="toolbar admin-only" id="video-toolbar" style="display:none;">
+    <button id="btn-add-video" class="primary-btn">添加视频</button>
+  </section>
+
+  <section id="video-list" class="card-list"></section>
+
+  <div class="dialog-backdrop" id="video-dialog" style="display:none;">
+    <div class="dialog">
+      <h2>添加 B 站视频</h2>
+      <label class="field">
+        <span>B 站链接</span>
+        <input type="text" id="bili-url" placeholder="https://www.bilibili.com/video/...">
+      </label>
+      <div class="dialog-actions">
+        <button id="btn-cancel-video" class="text-btn">取消</button>
+        <button id="btn-fetch-video" class="primary-btn">获取信息</button>
+      </div>
+      <div id="video-preview" class="preview-card" style="display:none;"></div>
+      <div class="dialog-actions" id="video-save-actions" style="display:none;">
+        <button id="btn-save-video" class="primary-btn">保存</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> 个人数字花园</span>
+</footer>
+
+<script src="/js/common.js"></script>
+<script src="/js/videos.js"></script>
+</body>
+</html>
+
